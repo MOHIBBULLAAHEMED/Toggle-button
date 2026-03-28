@@ -1,0 +1,45 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+}
+
+#outre-div{
+    width: 150px;
+    height: 60px;
+    border-radius: 50px;
+    border: 5px solid black;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    padding: 5px;
+    transition: background 0.3s;
+}
+
+#inner-div{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    border: 2.5px solid black;
+    background-image: url(/sun.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    transition: transform 0.3s; /* 🔥 animation */
+}
+
+/* active state */
+.active{
+    background: black;
+}
+
+.active #inner-div{
+    transform: translateX(90px); /* 🔥 move right */
+    background-image: url(/moon.png);
+}
